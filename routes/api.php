@@ -14,6 +14,6 @@ Route::get('/generate-password', [
 ]);
 
 Route::post('/url-analysis', [
-    URLanalyzerController::class, 
+    Equipo3Controller::class, 
     'analyze'
 ]);
