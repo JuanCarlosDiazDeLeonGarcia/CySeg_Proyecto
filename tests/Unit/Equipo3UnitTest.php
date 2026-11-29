@@ -108,4 +108,6 @@ class Equipo3UnitTest extends TestCase
         $this->assertSame(10, $result['score']);
         $this->assertContains('Puerto no estándar: 8080', $result['indicators']);
     }
+
+    //test
 }
