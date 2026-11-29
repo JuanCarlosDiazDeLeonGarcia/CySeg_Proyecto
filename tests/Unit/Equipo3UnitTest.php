@@ -16,7 +16,7 @@ class Equipo3UnitTest extends TestCase
         $this->controller = new Equipo3Controller;
     }
 
-    // ===== Pruebas de Juan Carlos =====
+    // ===== Pruebas de Juan Carlos 1 =====
 
     // Probar que una URL segura devuelve un puntaje de 0 y no tiene indicadores
     public function test_safe_url_scores_zero(): void
