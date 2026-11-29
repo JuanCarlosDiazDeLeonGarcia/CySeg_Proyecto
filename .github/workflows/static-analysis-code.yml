@@ -2,7 +2,10 @@ name: Static Code Review
 
 on:
   push:
-   branches: [ "develop" ]
+    branches: [ "main", "testing" ]
+  pull_request:
+    branches: [ "main", "testing" ]
+  workflow_dispatch:
 
 jobs:
   static-analysis:
