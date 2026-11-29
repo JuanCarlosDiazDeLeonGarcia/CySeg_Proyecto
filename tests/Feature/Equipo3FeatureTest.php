@@ -120,7 +120,7 @@ class Equipo3FeatureTest extends TestCase
             ->assertJsonMissingPath('score');
     }
 
-    // Tipo de entrada incorrecta: la URL debe ser texto; un valor booleano es rechazado y no se ejecuta análisis.
+    // La URL debe ser texto, un valor booleano es rechazado y no se ejecuta análisis.
     public function test_url_as_boolean_is_rejected(): void
     {
         $this->postJson('/api/url-analysis', [
