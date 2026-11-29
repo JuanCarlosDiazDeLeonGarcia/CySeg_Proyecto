@@ -54,6 +54,9 @@ class Equipo3Controller extends Controller
         ], $status);
     }
 
+    /**
+     * @return array{score: int, indicators: list<string>}
+     */
     public function inspectUrl(string $url): array
     {
         $indicators = [];
