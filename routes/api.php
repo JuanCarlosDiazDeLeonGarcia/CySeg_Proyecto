@@ -13,8 +13,3 @@ Route::get('/generate-password', [
     OperationsController::class,
     'generate',
 ]);
-
-Route::post('/url-analysis', [
-    Equipo3Controller::class, 
-    'analyze'
-]);
